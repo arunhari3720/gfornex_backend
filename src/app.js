@@ -54,7 +54,7 @@ app.use("/api/auth/user", UserRoutes);
 
 // Master Routes
 app.use("/api/auth/master", MasterRoutes);
-
+app.use("/api/contact", ContactRoutes);
 // Error Handling
 app.use(notFound);
 app.use(errorHandler);
