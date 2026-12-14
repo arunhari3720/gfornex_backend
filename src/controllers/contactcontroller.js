@@ -312,6 +312,12 @@ const sendContactEnquiry = async (req, res) => {
           name: "Gfornex Technologies",
         },
       ],
+      cc: [
+  {
+    email: "gfornex.official@gmail.com",
+    name: "Gfornex Technologies",
+  },
+],
       replyTo: {
         email: cleanEmail,
         name: cleanName,
