@@ -7,6 +7,7 @@ const fs = require("node:fs");
 const UserRoutes = require("./routes/userroutes/userroutes");
 const MasterRoutes = require("./routes/masterroutes/masterroutes");
 const ContactRoutes = require("./routes/contactroutes");
+const AiRoutes=require("./routes/airoutes/airoutes")
 const {
   notFound,
   errorHandler,
@@ -55,6 +56,7 @@ app.use("/api/auth/user", UserRoutes);
 // Master Routes
 app.use("/api/auth/master", MasterRoutes);
 app.use("/api/contact", ContactRoutes);
+app.use("/api/ai", AiRoutes);
 // Error Handling
 app.use(notFound);
 app.use(errorHandler);
